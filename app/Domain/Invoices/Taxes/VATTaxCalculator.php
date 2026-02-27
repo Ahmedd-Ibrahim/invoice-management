@@ -1,0 +1,14 @@
+<?php
+
+namespace App\Domain\Invoices\Taxes;
+
+class VATTaxCalculator implements TaxCalculatorInterface
+{
+    private const RATE = 0.15;
+
+    public function calculate(float $amount): float
+    {
+        return round($amount * self::RATE, 2);
+    }
+}
+

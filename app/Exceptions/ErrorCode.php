@@ -1,0 +1,11 @@
+<?php
+
+namespace App\Exceptions;
+
+enum ErrorCode: string
+{
+    case CONTRACT_NOT_ACTIVE = 'CONTRACT_NOT_ACTIVE';
+    case INSUFFICIENT_BALANCE = 'INSUFFICIENT_BALANCE';
+    case INVOICE_CANCELLED = 'INVOICE_CANCELLED';
+    case INVOICE_NOT_FOUND = 'INVOICE_NOT_FOUND';
+}
